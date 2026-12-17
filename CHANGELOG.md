@@ -7,6 +7,7 @@
 
 ### Changed
 - `RactorNetworkScheduler#memory` reader added. The `memory:` argument is retained but, as before, not shared with workers; comments and docs now say so.
+- Requires `robot_lab` 0.6.3 or newer (adds the `RobotLab::Delegate` tool and binds each tool in a robot's `local_tools` to that robot on every run).
 - Docs and code comments corrected to match the code: `RobotLab::Tool` / `parameter` DSL, `RobotLab::Network.new(parallel_mode: :ractor)`, global pool sizing, and the current limitation that robots cannot be constructed inside a worker Ractor.
 
 ### Removed

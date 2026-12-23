@@ -141,7 +141,7 @@ section("Part 2: Network.new(parallel_mode: :ractor)")
 # routes through RactorNetworkScheduler instead of SimpleFlow::Pipeline.
 # The default mode is :async (unchanged SimpleFlow behavior).
 
-model    = "qwen/qwen3.8-27b"
+model    = "qwen4-35b-a3b-mlx"
 provider = "lms"
 
 network = RobotLab::Network.new(name: "research_pipeline", parallel_mode: :ractor) do

@@ -16,11 +16,11 @@ $stdout.sync = true
 # Fallback for when direnv has not activated examples/.envrc
 ENV["ROBOT_LAB_TEMPLATE_PATH"] ||= File.join(__dir__, "prompts")
 
-# Local models via LM Studio (ruby_llm-providers-lms). qwen3.8 for the
+# Local models via LM Studio (ruby_llm-providers-lms). Qwen 4 for the
 # tool-heavy demos; no API keys needed.
 RubyLLM.configure do |c|
   c.logger        = Logger.new(File::NULL)
-  c.default_model = "qwen/qwen3.8-27b"
+  c.default_model = "qwen4-35b-a3b-mlx"
   c.lms_api_base  = ENV.fetch("LMS_API_BASE", "http://localhost:1234/v1")
 end
 
